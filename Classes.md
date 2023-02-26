@@ -35,26 +35,26 @@ public static void UnloadPhysicalDirectory(string path);
 ```
 UnloadPhysicalDirectory detaches/unloads a so-called physical directory, and much like `UnloadDirectory` it ignores the actual path, and only compares the path string given.
 
-## Load
+### Load
 ```cs
 public static ContentLump? Load(string resource);
 ```
 Load a file/ContentLump from the mounted/loaded directories or physical directories. Newer loaded directories are fetched from before other directories.  
 ***Physical directories will always be loaded from before packed directories***
 
-## LoadBytes
+### LoadBytes
 ```cs
 public static byte[] LoadBytes(string resource);
 ```
 Load binary data from a resource name, this is simply a wrapper for `Content.Load(resource).Data`, and it returns an empty byte array if the resource is not found
 
-## LoadString
+### LoadString
 ```cs
 public static string LoadString(string resource);
 ```
 Load a string from a resource, this simple converts the content from `LoadBytes` to a string via UTF-8, and thus returns an empty string if the resource doesn't exist.
 
-## LoadStream
+### LoadStream
 ```cs
 public static Stream LoadStream(string resource);
 ```
